@@ -1,6 +1,6 @@
 {
   "script_version": "v10_history_guard_20260513",
-  "updated_at": "2026-12-16T05:43:01+00:00",
+  "updated_at": "2026-12-16T06:24:29+00:00",
   "expected_trade_date": "2026-12-16",
   "stale_codes": [
     "014362",
@@ -33,7 +33,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.1274 | AKShare fund_open_fund_info_em:2026-12-15:1.1274; reference_only=新浪财经fu_估算参考:2026-12-16:1.1255(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.1274 | AKShare fund_open_fund_info_em:2026-12-15:1.1274; reference_only=新浪财经fu_估算参考:2026-12-16:1.1276(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "001511": {
       "code": "001511",
@@ -49,7 +49,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:2.18 | AKShare fund_open_fund_info_em:2026-12-15:2.18; reference_only=新浪财经fu_估算参考:2026-12-16:2.2113(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:2.18 | AKShare fund_open_fund_info_em:2026-12-15:2.18; reference_only=新浪财经fu_估算参考:2026-12-16:2.2056(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "007120": {
       "code": "007120",
@@ -65,7 +65,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.37 | AKShare fund_open_fund_info_em:2026-12-15:1.37; reference_only=新浪财经fu_估算参考:2026-12-16:1.4103(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.37 | AKShare fund_open_fund_info_em:2026-12-15:1.37; reference_only=新浪财经fu_估算参考:2026-12-16:1.408(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "169101": {
       "code": "169101",
@@ -81,7 +81,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.263 | AKShare fund_open_fund_info_em:2026-12-15:1.263; reference_only=新浪财经fu_估算参考:2026-12-16:1.3002(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.263 | AKShare fund_open_fund_info_em:2026-12-15:1.263; reference_only=新浪财经fu_估算参考:2026-12-16:1.2949(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "007119": {
       "code": "007119",
@@ -97,7 +97,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.413 | AKShare fund_open_fund_info_em:2026-12-15:1.413; reference_only=新浪财经fu_估算参考:2026-12-16:1.4564(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.413 | AKShare fund_open_fund_info_em:2026-12-15:1.413; reference_only=新浪财经fu_估算参考:2026-12-16:1.4516(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "006608": {
       "code": "006608",
@@ -113,7 +113,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.3219 | AKShare fund_open_fund_info_em:2026-12-15:1.3219; reference_only=新浪财经fu_估算参考:2026-12-16:1.3311(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.3219 | AKShare fund_open_fund_info_em:2026-12-15:1.3219; reference_only=新浪财经fu_估算参考:2026-12-16:1.3249(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "163417": {
       "code": "163417",
@@ -129,7 +129,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.7327 | AKShare fund_open_fund_info_em:2026-12-15:1.7327; reference_only=新浪财经fu_估算参考:2026-12-16:1.7675(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.7327 | AKShare fund_open_fund_info_em:2026-12-15:1.7327; reference_only=新浪财经fu_估算参考:2026-12-16:1.769(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "010340": {
       "code": "010340",
@@ -145,7 +145,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8532 | AKShare fund_open_fund_info_em:2026-12-15:0.8532; reference_only=新浪财经fu_估算参考:2026-12-16:0.8573(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8532 | AKShare fund_open_fund_info_em:2026-12-15:0.8532; reference_only=新浪财经fu_估算参考:2026-12-16:0.8537(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "010273": {
       "code": "010273",
@@ -161,7 +161,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8732 | AKShare fund_open_fund_info_em:2026-12-15:0.8732; reference_only=新浪财经fu_估算参考:2026-12-16:0.8735(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8732 | AKShare fund_open_fund_info_em:2026-12-15:0.8732; reference_only=新浪财经fu_估算参考:2026-12-16:0.8722(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "010186": {
       "code": "010186",
@@ -177,7 +177,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.732 | AKShare fund_open_fund_info_em:2026-12-15:0.732; reference_only=新浪财经fu_估算参考:2026-12-16:0.7358(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.732 | AKShare fund_open_fund_info_em:2026-12-15:0.732; reference_only=新浪财经fu_估算参考:2026-12-16:0.734(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "010027": {
       "code": "010027",
@@ -193,7 +193,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.6205 | AKShare fund_open_fund_info_em:2026-12-15:0.6205; reference_only=新浪财经fu_估算参考:2026-12-16:0.6224(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.6205 | AKShare fund_open_fund_info_em:2026-12-15:0.6205; reference_only=新浪财经fu_估算参考:2026-12-16:0.62(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "501054": {
       "code": "501054",
@@ -209,7 +209,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.4045 | AKShare fund_open_fund_info_em:2026-12-15:1.4045; reference_only=新浪财经fu_估算参考:2026-12-16:1.4146(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:1.4045 | AKShare fund_open_fund_info_em:2026-12-15:1.4045; reference_only=新浪财经fu_估算参考:2026-12-16:1.4125(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "011006": {
       "code": "011006",
@@ -225,7 +225,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.6435 | AKShare fund_open_fund_info_em:2026-12-15:0.6435; reference_only=新浪财经fu_估算参考:2026-12-16:0.6436(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.6435 | AKShare fund_open_fund_info_em:2026-12-15:0.6435; reference_only=新浪财经fu_估算参考:2026-12-16:0.6418(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     },
     "501049": {
       "code": "501049",
@@ -241,7 +241,7 @@
       "date_ok": false,
       "expected_trade_date": "2026-12-16",
       "script_version": "v10_history_guard_20260513",
-      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8109 | AKShare fund_open_fund_info_em:2026-12-15:0.8109; reference_only=新浪财经fu_估算参考:2026-12-16:0.815(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
+      "diagnosis": "script=v10_history_guard_20260513; history=AKShare fund_open_fund_info_em; official_candidates=东方财富JSON最新净值:2026-12-15:0.8109 | AKShare fund_open_fund_info_em:2026-12-15:0.8109; reference_only=新浪财经fu_估算参考:2026-12-16:0.8144(参考); WARNING: latest date 2026-12-15 < expected 2026-12-16"
     }
   }
 }
